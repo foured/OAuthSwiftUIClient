@@ -1,0 +1,91 @@
+/* 
+  Localizable.strings
+  OAuth
+
+  Created by Иван Топоров on 01.03.2026.
+  
+*/
+// Authentication
+"auth.login" = "Войти";
+"auth.register" = "Регистрация";
+"auth.username" = "Имя пользователя";
+"auth.password" = "Пароль";
+"auth.clientName" = "Имя клиента";
+"auth.registerClient" = "Зарегистрировать клиент";
+"auth.registerUser" = "Зарегистрировать пользователя";
+"auth.authenticate" = "Аутентификация";
+"auth.signIn" = "Войти";
+"auth.reset" = "Сброс";
+"auth.resetFlow" = "Сбросить процесс";
+"auth.progress" = "Прогресс";
+"auth.secure" = "Безопасная аутентификация";
+"auth.oauth" = "OAuth 2.1 с PKCE";
+
+// Profile
+"profile.title" = "Профиль";
+"profile.userInfo" = "Информация о пользователе";
+"profile.userId" = "ID пользователя";
+"profile.name" = "Имя";
+"profile.email" = "Email";
+"profile.updated" = "Последнее обновление";
+"profile.tokenInfo" = "Информация о токене";
+"profile.refreshProfile" = "Обновить профиль";
+"profile.refreshToken" = "Обновить токен";
+"profile.logout" = "Выйти";
+"profile.loading" = "Загрузка профиля...";
+"profile.noData" = "Нет данных профиля";
+"profile.tryAgain" = "Попробовать снова";
+
+// Token Status
+"token.noSession" = "Нет активной сессии";
+"token.expiresIn" = "Истекает через";
+"token.expired" = "Токен истек";
+"token.valid" = "Токен действителен";
+"token.refreshing" = "Обновление токена...";
+"token.issued" = "Выдан";
+"token.expires" = "Истекает";
+"token.timeLeft" = "Осталось";
+"token.scope" = "Область доступа";
+"token.lastRefresh" = "Последнее обновление";
+"token.expiringSoon" = "Токен скоро истечет - автоматическое обновление";
+
+// Notifications
+"notification.loggedIn" = "Успешный вход";
+"notification.loggedOut" = "Выход выполнен";
+"notification.clientRegistered" = "Клиент успешно зарегистрирован";
+"notification.userRegistered" = "Пользователь успешно зарегистрирован";
+"notification.tokenRefreshed" = "Токен успешно обновлен";
+
+// Errors
+"error.title" = "Ошибка";
+"error.ok" = "ОК";
+"error.invalidURL" = "Неверный URL сервера";
+"error.clientNotRegistered" = "Клиент не зарегистрирован. Пожалуйста, зарегистрируйте клиент.";
+"error.notAuthenticated" = "Не аутентифицирован. Пожалуйста, войдите.";
+"error.noRefreshToken" = "Нет токена обновления. Пожалуйста, войдите снова.";
+"error.sessionExpired" = "Сессия истекла. Пожалуйста, войдите снова.";
+"error.tooManyRequests" = "Слишком много попыток. Пожалуйста, подождите.";
+"error.network" = "Ошибка сети. Проверьте подключение.";
+"error.server" = "Ошибка сервера: %@";
+"error.badRequest" = "Неверный запрос: %@";
+"error.unknown" = "Неизвестная ошибка";
+
+// Steps
+"step.credentials" = "Шаг 1: Введите учетные данные";
+"step.client" = "Шаг 2: Регистрация клиента";
+"step.user" = "Шаг 3: Регистрация пользователя";
+"step.auth" = "Шаг 4: Аутентификация";
+"step.complete" = "Завершить аутентификацию";
+"step.reauth" = "Повторный вход";
+"step.clientLabel" = "Клиент";
+"step.userLabel" = "Пользователь";
+"step.authLabel" = "Аутентификация";
+
+// Buttons
+"button.next" = "Далее";
+"button.back" = "Назад";
+"button.cancel" = "Отмена";
+"button.done" = "Готово";
+
+// Processing
+"processing" = "Обработка...";

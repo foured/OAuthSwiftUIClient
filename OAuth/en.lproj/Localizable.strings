@@ -1,0 +1,91 @@
+/* 
+  Localizable.strings
+  OAuth
+
+  Created by Иван Топоров on 01.03.2026.
+  
+*/
+// Authentication
+"auth.login" = "Log In";
+"auth.register" = "Register";
+"auth.username" = "Username";
+"auth.password" = "Password";
+"auth.clientName" = "Client Name";
+"auth.registerClient" = "Register Client";
+"auth.registerUser" = "Register User";
+"auth.authenticate" = "Authenticate";
+"auth.signIn" = "Sign In";
+"auth.reset" = "Reset";
+"auth.resetFlow" = "Reset Flow";
+"auth.progress" = "Progress";
+"auth.secure" = "Secure Authentication";
+"auth.oauth" = "OAuth 2.1 with PKCE";
+
+// Profile
+"profile.title" = "Profile";
+"profile.userInfo" = "User Information";
+"profile.userId" = "User ID";
+"profile.name" = "Name";
+"profile.email" = "Email";
+"profile.updated" = "Last Updated";
+"profile.tokenInfo" = "Token Information";
+"profile.refreshProfile" = "Refresh Profile";
+"profile.refreshToken" = "Refresh Token";
+"profile.logout" = "Logout";
+"profile.loading" = "Loading profile...";
+"profile.noData" = "No profile data";
+"profile.tryAgain" = "Try Again";
+
+// Token Status
+"token.noSession" = "No active session";
+"token.expiresIn" = "Expires in";
+"token.expired" = "Token expired";
+"token.valid" = "Token valid";
+"token.refreshing" = "Refreshing token...";
+"token.issued" = "Issued";
+"token.expires" = "Expires";
+"token.timeLeft" = "Time left";
+"token.scope" = "Scope";
+"token.lastRefresh" = "Last refresh";
+"token.expiringSoon" = "Token expiring soon - auto-refresh will occur";
+
+// Notifications
+"notification.loggedIn" = "Logged in successfully";
+"notification.loggedOut" = "Logged out successfully";
+"notification.clientRegistered" = "Client registered successfully";
+"notification.userRegistered" = "User registered successfully";
+"notification.tokenRefreshed" = "Token refreshed successfully";
+
+// Errors
+"error.title" = "Error";
+"error.ok" = "OK";
+"error.invalidURL" = "Invalid server URL";
+"error.clientNotRegistered" = "Client not registered. Please register client first.";
+"error.notAuthenticated" = "Not authenticated. Please log in.";
+"error.noRefreshToken" = "No refresh token available. Please log in again.";
+"error.sessionExpired" = "Session expired. Please log in again.";
+"error.tooManyRequests" = "Too many attempts. Please wait a moment.";
+"error.network" = "Network error. Please check your connection.";
+"error.server" = "Server error: %@";
+"error.badRequest" = "Invalid request: %@";
+"error.unknown" = "Unknown error";
+
+// Steps
+"step.credentials" = "Step 1: Enter Credentials";
+"step.client" = "Step 2: Client Registration";
+"step.user" = "Step 3: User Registration";
+"step.auth" = "Step 4: Authentication";
+"step.complete" = "Complete Authentication";
+"step.reauth" = "Re-authenticate";
+"step.clientLabel" = "Client";
+"step.userLabel" = "User";
+"step.authLabel" = "Auth";
+
+// Buttons
+"button.next" = "Next";
+"button.back" = "Back";
+"button.cancel" = "Cancel";
+"button.done" = "Done";
+
+// Processing
+"processing" = "Processing...";
